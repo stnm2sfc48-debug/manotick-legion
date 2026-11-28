@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home | Royal Canadian Legion Manotick Branch 314</title>
+<meta name="description" content="Royal Canadian Legion Manotick Branch 314: Remembrance, service to Veterans, volunteerism and community.">
+<style>
+:root{--navy:#14213d;--navy2:#1f3160;--red:#b3121b;--red2:#d42a2f;--gold:#c9a227;--cream:#faf7f0;--ink:#1d1d1f;--muted:#5b6170;--line:#e4dfd2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--navy);line-height:1.25}
+h1{font-size:clamp(2rem,4.5vw,3.1rem);margin:.2em 0}
+h2{font-size:1.7rem;margin:1.6em 0 .5em}
+h3{font-size:1.2rem;margin:1.2em 0 .3em}
+a{color:var(--red)}
+.ph{background:#fff4c2;border-bottom:1px dashed #b38f00;padding:0 .2em;font-style:normal}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.topbar{background:var(--navy);color:#fff;font-size:.85rem;text-align:center;padding:6px 12px;letter-spacing:.04em}
+header.site{background:#fff;border-bottom:4px solid var(--red);position:sticky;top:0;z-index:5}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--navy)}
+.brand svg{width:46px;height:46px;flex:none}
+.brand b{display:block;font-family:Georgia,serif;font-size:1.15rem}
+.brand small{color:var(--muted);font-size:.82rem}
+nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:0;padding:0}
+nav a{display:block;padding:8px 11px;border-radius:6px;text-decoration:none;color:var(--navy);font-weight:600;font-size:.92rem}
+nav a:hover{background:#f1ece0}
+nav a[aria-current=page]{background:var(--navy);color:#fff}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 70%);color:#fff;padding:64px 0 56px;position:relative;overflow:hidden}
+.hero h1{color:#fff}
+.hero p.lead{font-size:1.2rem;max-width:720px;color:#e6e9f2}
+.hero .kicker{text-transform:uppercase;letter-spacing:.18em;font-size:.8rem;color:var(--gold);font-weight:700}
+.hero .bgpoppy{position:absolute;right:-60px;top:-40px;width:340px;opacity:.13}
+.page-hero{padding:46px 0 38px}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:700;margin:6px 8px 0 0}
+.btn:hover{background:var(--red2)}
+.btn.ghost{background:transparent;border:2px solid #fff}
+.btn.ghost.dark{border-color:var(--navy);color:var(--navy)}
+main{padding:10px 0 50px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:-34px;position:relative}
+.pillar{background:#fff;border-radius:12px;padding:22px;box-shadow:0 6px 22px rgba(20,33,61,.1);border-top:5px solid var(--red)}
+.pillar h3{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.grid.g4{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:18px 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;text-align:center}
+.stat b{display:block;font-family:Georgia,serif;font-size:1.9rem;color:var(--red);line-height:1.1}
+.stat span{font-size:.9rem;color:var(--muted)}
+.warhead{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:3px solid var(--navy);padding-bottom:6px;margin-top:2.2em}
+.warhead h2{margin:0}.warhead span{color:var(--muted);font-weight:700}
+.jump{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 10px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);transition:transform .15s,box-shadow .15s}
+a.card:hover{transform:translateY(-3px);box-shadow:0 10px 26px rgba(20,33,61,.13)}
+.card .ico{font-size:2rem;line-height:1}
+.card h3{margin:.5em 0 .3em}
+.card p{margin:0 0 12px;color:var(--muted)}
+.card .more{margin-top:auto;color:var(--red);font-weight:700}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px 28px;margin:20px 0}
+.note{background:#eef2fb;border-left:5px solid var(--navy);padding:16px 20px;border-radius:8px;margin:20px 0}
+.alert{background:#fdecec;border-left:5px solid var(--red);padding:16px 20px;border-radius:8px;margin:20px 0}
+.alert h3,.note h3{margin-top:0}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;border:1px solid var(--line);font-size:.96rem}
+th,td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--navy);color:#fff;font-weight:600}
+tr:nth-child(even) td{background:#fbfaf6}
+.timeline{border-left:3px solid var(--red);margin:10px 0 0 8px;padding-left:24px}
+.timeline .ev{position:relative;margin-bottom:22px}
+.timeline .ev:before{content:"";position:absolute;left:-33px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--red)}
+.timeline .yr{font-weight:800;color:var(--red);font-family:Georgia,serif;font-size:1.05rem}
+.quote{font-family:Georgia,serif;font-size:1.25rem;text-align:center;color:var(--navy);padding:26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:34px 0}
+.quote small{display:block;font-size:.9rem;color:var(--muted);margin-top:8px;font-family:inherit}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+ul.check{list-style:none;padding:0}
+ul.check li{padding-left:28px;position:relative;margin:6px 0}
+ul.check li:before{content:"\2713";position:absolute;left:0;color:var(--red);font-weight:800}
+.cta{background:var(--red);color:#fff;border-radius:14px;padding:30px 32px;margin:40px 0 10px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.cta h2{color:#fff;margin:0 0 4px}
+.cta p{margin:0;color:#ffe3e3}
+.cta .btn{background:#fff;color:var(--red)}
+footer{background:var(--navy);color:#cfd5e6;padding:36px 0 26px;font-size:.92rem}
+footer a{color:#fff}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+footer h4{color:#fff;font-family:Georgia,serif;margin:0 0 8px;font-size:1.05rem}
+footer .fine{border-top:1px solid #33456f;margin-top:24px;padding-top:14px;text-align:center;color:#9aa6c4}
+@media (max-width:760px){header.site{position:static}.hero{padding:44px 0 50px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar">Remembrance &middot; Service &middot; Volunteerism &middot; Citizenship &mdash; Lest We Forget</div>
+<header class="site"><div class="wrap hdr">
+  <a class="brand" href="index.html"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#c8102e"><ellipse cx="50" cy="28" rx="22" ry="24"/><ellipse cx="72" cy="50" rx="24" ry="22"/><ellipse cx="50" cy="72" rx="22" ry="24"/><ellipse cx="28" cy="50" rx="24" ry="22"/></g><circle cx="50" cy="50" r="15" fill="#111"/><circle cx="50" cy="50" r="5" fill="#2a7a2a"/></svg><span><b>The Royal Canadian Legion</b><small>Manotick Branch 314 &middot; Manotick, Ontario</small></span></a>
+  <nav aria-label="Main"><ul><li><a href="index.html" aria-current=page>Home</a></li><li><a href="world-wars.html">World Wars</a></li><li><a href="remembrance.html">Peacekeepers</a></li><li><a href="recreation.html">Recreation</a></li><li><a href="poppy-campaign.html">Poppy Campaign</a></li><li><a href="leadership.html">Leadership</a></li><li><a href="veterans-support.html">Veterans Support</a></li><li><a href="history.html">Our History</a></li></ul></nav>
+</div></header>
+<section class="hero"><div class="bgpoppy"><svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#c8102e"><ellipse cx="50" cy="28" rx="22" ry="24"/><ellipse cx="72" cy="50" rx="24" ry="22"/><ellipse cx="50" cy="72" rx="22" ry="24"/><ellipse cx="28" cy="50" rx="24" ry="22"/></g><circle cx="50" cy="50" r="15" fill="#111"/><circle cx="50" cy="50" r="5" fill="#2a7a2a"/></svg></div><div class="wrap">
+<div class="kicker">The Royal Canadian Legion &middot; Manotick Branch 314</div>
+<h1>Serving those who served.<br>Building the community they protected.</h1>
+<p class="lead">We are a branch of neighbours. Veterans, families and friends who give their time to remember, to care for Veterans, and to make Manotick a stronger place to live.</p>
+<a class="btn" href="poppy-campaign.html">Volunteer with us</a><a class="btn ghost" href="veterans-support.html">Help for Veterans</a>
+</div></section>
+<main id="main"><div class="wrap">
+
+<div class="pillars">
+  <div class="pillar"><h3>&#129309; Volunteerism</h3><p>Everything we do runs on volunteers: the poppy trays, the dart league, the hospital visits. An hour of your time goes straight back into the community.</p></div>
+  <div class="pillar"><h3>&#127894; Service</h3><p>We help Veterans and their families. That includes free help with Veterans Affairs claims, emergency help from the Poppy Fund, and friendly visits to those who are ill or alone.</p></div>
+  <div class="pillar"><h3>&#127464;&#127462; Citizenship</h3><p>We keep the memory of Canada's service alive in our schools and our streets. We also stand up for the values Veterans defended: freedom, fairness and duty to others.</p></div>
+</div>
+
+<h2>Explore our branch</h2>
+<div class="grid g4">
+  <a class="card" href="world-wars.html"><span class="ico">&#127894;&#65039;</span><h3>The World Wars</h3><p>Over 1.6 million Canadians and Newfoundlanders served in the First and Second World Wars, from Vimy Ridge to Juno Beach.</p><span class="more">Honour their service &rarr;</span></a>
+  <a class="card" href="remembrance.html"><span class="ico">&#128330;&#65039;</span><h3>Remembering Our Peacekeepers</h3><p>Honouring the Canadians who served in peace missions from 1947 to today, from Suez and Cyprus to Bosnia, Rwanda and beyond.</p><span class="more">Remember with us &rarr;</span></a>
+  <a class="card" href="recreation.html"><span class="ico">&#127919;</span><h3>Recreation &amp; Activities</h3><p>Darts, cards, board games, pool and shuffleboard. Good company, friendly competition and everyone welcome.</p><span class="more">See the schedule &rarr;</span></a>
+  <a class="card" href="poppy-campaign.html"><span class="ico">&#127802;</span><h3>Poppy Campaign Volunteers</h3><p>Every poppy you hand out helps a Veteran. Find out how to take a shift, place a tray or count donations.</p><span class="more">Sign up to volunteer &rarr;</span></a>
+  <a class="card" href="leadership.html"><span class="ico">&#11088;</span><h3>Activity Leadership</h3><p>Meet the volunteers who run our leagues and programs, and find out how you can step up to lead.</p><span class="more">Meet the team &rarr;</span></a>
+  <a class="card" href="veterans-support.html"><span class="ico">&#10084;&#65039;</span><h3>Help for Ailing Veterans</h3><p>Free help with claims, emergency assistance, and visits to Veterans who are ill or in care. You don't need to be a member.</p><span class="more">Get or give help &rarr;</span></a>
+  <a class="card" href="history.html"><span class="ico">&#128220;</span><h3>History of the Legion</h3><p>From a 1925 gathering of First World War veterans in Winnipeg to a century of Remembrance, and Manotick's own story.</p><span class="more">Read our story &rarr;</span></a>
+</div>
+
+<div class="quote">&ldquo;They shall grow not old, as we that are left grow old.&rdquo;<small>Laurence Binyon, <em>For the Fallen</em> (1914), recited at every Legion gathering as the Act of Remembrance</small></div>
+
+<section id="indigenous-veterans" style="margin:10px 0 30px">
+<div class="warhead"><h2>Honouring Indigenous Veterans</h2><span>First Nations &middot; Inuit &middot; M&eacute;tis</span></div>
+<p style="font-size:1.08rem">First Nations, Inuit and M&eacute;tis people have served Canada in every major conflict, often at a higher rate than any other group in the country. Many enlisted even though they could not vote, and some communities sent nearly every eligible young man. Many came home to find they did not receive the same benefits and support as other Veterans. We honour their service, and their courage on the battlefield and after.</p>
+<div class="stats">
+<div class="stat"><b>4,000+</b><span>Indigenous people served in the First World War</span></div>
+<div class="stat"><b>3,000+</b><span>First Nations members served in the Second World War, plus many Inuit and M&eacute;tis</span></div>
+<div class="stat"><b>12,000+</b><span>Indigenous people served across both World Wars and Korea</span></div>
+<div class="stat"><b>November 8</b><span>Indigenous Veterans Day</span></div>
+</div>
+<div class="grid g4">
+<div class="card"><span class="ico">&#127894;&#65039;</span><h3>Francis Pegahmagabow</h3><p>An Ojibwe soldier from Wasauksing First Nation in Ontario. He was a scout and sniper in the First World War and earned the Military Medal three times. He is one of the most decorated Indigenous soldiers in Canadian history.</p></div>
+<div class="card"><span class="ico">&#127894;&#65039;</span><h3>Tommy Prince</h3><p>From Brokenhead Ojibway Nation in Manitoba. He served with the elite "Devil's Brigade" in the Second World War, then in Korea, and earned both the Military Medal and the American Silver Star.</p></div>
+<div class="card"><span class="ico">&#128483;&#65039;</span><h3>The Cree Code Talkers</h3><p>In the Second World War, Cree speakers sent military messages in their own language. The enemy could not read them, which helped keep vital information safe.</p></div>
+<div class="card"><span class="ico">&#127809;</span><h3>The Odjick Brothers</h3><p>Robert and Basil Odjick, of Kitigan Zibi Anishinabeg First Nation in the Ottawa Valley, both gave their lives in 1944&ndash;45. Basil was lost in Normandy, and Robert in the liberation of the Netherlands.</p></div>
+</div>
+<div class="note"><h3>Remember with us</h3>
+<p>Each <b>November 8</b> on Indigenous Veterans Day, our branch pauses to honour First Nations, Inuit and M&eacute;tis Veterans <span class="ph">[time &amp; location of branch observance]</span>. In Ottawa, the <b>National Aboriginal Veterans Monument</b> in Confederation Park was unveiled on June 21, 2001. It is a short walk from the National War Memorial. If you are an Indigenous Veteran, or a family member with a story to share, we would be honoured to hear from you.</p></div>
+</section>
+
+<div class="two">
+  <div class="panel"><h3 style="margin-top:0">Upcoming at the branch</h3>
+    <p>See dates for league nights, meetings, dinners and ceremonies on our events calendar.</p>
+    <a class="btn ghost dark" href="#">Open the events calendar</a>
+    <p style="font-size:.85rem;color:var(--muted)">Link this button to the site's Events page.</p></div>
+  <div class="panel"><h3 style="margin-top:0">Become a member</h3>
+    <p>You don't need to have served to join. Membership is open to Veterans, their families, and any Canadian who wants to support them.</p>
+    <a class="btn" href="#">Join the Legion</a>
+    <p style="font-size:.85rem;color:var(--muted)">Lounge hours: Tue&ndash;Sat 1&ndash;5 pm; also Thu 6:30&ndash;9 pm and Fri 6&ndash;8 pm. Closed Sun &amp; Mon.</p></div>
+</div>
+<div class="cta"><div><h2>Give an hour. Make a difference.</h2><p>Volunteers keep our Veterans cared for and our community connected.</p></div><a class="btn" href="leadership.html">Find a volunteer role</a></div>
+</div></main>
+<footer><div class="wrap">
+  <div class="cols">
+    <div><h4>The Royal Canadian Legion<br>Manotick Branch 314</h4>
+      <p>5550 Ann Street<br>Manotick, ON<br>
+      Phone: <a href="tel:6136923243">(613) 692-3243</a><br>Email: <span class="ph">[email@manoticklegion.ca]</span></p></div>
+    <div><h4>Explore</h4><p><a href="index.html">Home</a><br><a href="world-wars.html">World Wars</a><br><a href="remembrance.html">Peacekeepers</a><br><a href="recreation.html">Recreation</a><br><a href="poppy-campaign.html">Poppy Campaign</a><br><a href="leadership.html">Leadership</a><br><a href="veterans-support.html">Veterans Support</a><br><a href="history.html">Our History</a></p></div>
+    <div><h4>Need help now?</h4><p>Veterans Affairs Canada Assistance Service (24/7, free, confidential): <a href="tel:18002687708">1-800-268-7708</a><br>
+      Suicide Crisis Helpline: call or text <a href="tel:988">9-8-8</a><br>
+      Legion Service Officers: <a href="tel:18775344666">1-877-534-4666</a></p></div>
+  </div>
+  <div class="fine">&copy; The Royal Canadian Legion, Manotick Branch 314. Open to all Canadians who share our commitment to Veterans and community. <em>We will remember them.</em></div>
+</div></footer>
+</body>
+</html>
